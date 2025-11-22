@@ -1,0 +1,1 @@
+java -Xms1024M -Xmx4062M -jar server.jar --nogui

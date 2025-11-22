@@ -1,0 +1,42 @@
+[15:46:04] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:46:06] [ServerMain/INFO]: Loaded 7 recipes
+[15:46:07] [ServerMain/INFO]: Loaded 1271 advancements
+[15:46:07] [Server thread/INFO]: Starting minecraft server version 1.20.4
+[15:46:07] [Server thread/INFO]: Loading properties
+[15:46:07] [Server thread/INFO]: Default game type: SURVIVAL
+[15:46:07] [Server thread/INFO]: Generating keypair
+[15:46:07] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:46:07] [Server thread/INFO]: Using default channel type
+[15:46:08] [Server thread/INFO]: Preparing level "world"
+[15:46:09] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:46:13] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-5/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[15:46:13] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[15:46:14] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[15:46:14] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[15:46:15] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[15:46:15] [Worker-Main-6/INFO]: Preparing spawn area: 27%
+[15:46:16] [Server thread/INFO]: Time elapsed: 6395 ms
+[15:46:16] [Server thread/INFO]: Done (8.125s)! For help, type "help"
+[15:46:24] [User Authenticator #1/INFO]: UUID of player CurvesMC is e8a06aa1-f440-4423-bbd2-c37e9e70d8e9
+[15:46:24] [Server thread/INFO]: CurvesMC[/192.168.50.56:57061] logged in with entity id 96 at (-1461.5, 64.0, -1031.5)
+[15:46:24] [Server thread/INFO]: CurvesMC joined the game
+[15:47:04] [Server thread/INFO]: CurvesMC lost connection: Disconnected
+[15:47:04] [Server thread/INFO]: CurvesMC left the game
+[15:47:10] [Server thread/INFO]: Stopping the server
+[15:47:10] [Server thread/INFO]: Stopping server
+[15:47:10] [Server thread/INFO]: Saving players
+[15:47:10] [Server thread/INFO]: Saving worlds
+[15:47:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:47:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:47:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:47:10] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:47:10] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:47:10] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:47:10] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
